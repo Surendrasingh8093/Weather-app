@@ -22,7 +22,7 @@ export default function InfoBox({ info }){
         image={
           info.humidity > 80
            ? RAIN_URL 
-           : info.temp > 15
+           : info.temp > 30
            ? HOT_URL
            : COLD_URL
           }
